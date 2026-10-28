@@ -89,3 +89,9 @@
 
 [下载](https://github.com/liao1heng/vpn-releases/releases/tag/v0.1.14)
 
+## v0.1.15 (2026-10-28)
+
+来源提交：`7074b062c86820a544802c09278d0cd94af2300e`。取消服务密码7天有效期：首次验证后此设备持续免输，关闭/重开界面、主动重连及后台重启均保留授权；完整升级接受旧版已到期记录，无需重新登记。设备独立凭据与服务器撤销机制保留。Windows原生Go测试/vet及PS5回归、macOS构建和公开附件摘要校验通过；本版本Windows/macOS实机安装及长期使用尚未验收，保持预发布。
+
+[下载](https://github.com/liao1heng/vpn-releases/releases/tag/v0.1.15)
+
