@@ -95,3 +95,9 @@
 
 [下载](https://github.com/liao1heng/vpn-releases/releases/tag/v0.1.15)
 
+## v0.1.16 (2026-12-22)
+
+来源提交：`9c604a011723778007210b272120acb4ff889833`。补发 TUN 白名单边界修复：未命中域名或 IP/网段的虚拟网卡流量在本机丢弃，不再兜底转发 VPN。需完整升级后台。Windows 原生测试/vet 和 PS5 回归、macOS 构建及附件摘要校验通过；本版新包实机安装和长期使用未验收，Google Flow 间歇超时尚未解决，保持预发布。
+
+[下载](https://github.com/liao1heng/vpn-releases/releases/tag/v0.1.16)
+
